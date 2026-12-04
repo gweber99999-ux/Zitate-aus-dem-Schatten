@@ -1,0 +1,82 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile storing Shadow alias and archive statistics.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the profile owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Google display name of the user."
+        },
+        "shadowAlias": {
+          "type": "string",
+          "description": "Customizable Shadow Garden codename."
+        },
+        "favoriteCount": {
+          "type": "integer",
+          "description": "Total number of saved favorite quotes."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "displayName", "shadowAlias", "favoriteCount", "createdAt", "updatedAt"]
+    },
+    "FavoriteRecord": {
+      "title": "FavoriteRecord",
+      "description": "Saved Cid Kagenou quote bookmark scoped to a user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "quoteId": {
+          "type": "string",
+          "description": "Identifier of the bookmarked quote."
+        },
+        "categoryId": {
+          "type": "string",
+          "description": "Category identifier of the bookmarked quote."
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional personal occasion note for the quote."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "quoteId", "categoryId", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile document owned by userId."
+    },
+    "/users/{userId}/favorites/{quoteId}": {
+      "schema": { "$ref": "#/entities/FavoriteRecord" },
+      "description": "User-scoped bookmarked Cid Kagenou quotes."
+    }
+  }
+}

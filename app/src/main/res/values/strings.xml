@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Schattenkodex</string>
+    <string name="nav_codex">Kodex</string>
+    <string name="nav_discover">Entdecken</string>
+    <string name="nav_favorites">Archiv</string>
+    <string name="hero_badge">EMINENZ IM SCHATTEN</string>
+    <string name="hero_title">Spruch des Tages</string>
+    <string name="quick_oracle_title">Schatten-Orakel</string>
+    <string name="quick_oracle_subtitle">Wähle einen Anlass für einen sofortigen Spruch</string>
+    <string name="random_quote_button">Zufallsspruch</string>
+    <string name="categories_title">Alle Anlässe</string>
+    <string name="categories_subtitle">11 Kategorien • Mindestens 50 Sprüche pro Anlass</string>
+    <string name="search_placeholder">Sprüche, Anlässe oder Personas suchen…</string>
+    <string name="favorites_title">Schatten-Archiv</string>
+    <string name="favorites_empty_title">Dein Archiv liegt noch im Dunkeln</string>
+    <string name="favorites_empty_body">Markiere deine legendärsten Sprüche mit dem Lesezeichen-Symbol, um sie jederzeit griffbereit zu haben.</string>
+    <string name="favorites_explore_cta">Sprüche entdecken</string>
+    <string name="action_copy">Kopieren</string>
+    <string name="action_share">Teilen</string>
+    <string name="action_favorite">Merken</string>
+    <string name="action_unfavorite">Gemerkt</string>
+    <string name="action_atomic_mode">Atomic-Bühne</string>
+    <string name="action_speak">Vorlesen</string>
+    <string name="action_stop_speak">Stopp</string>
+    <string name="copied_snackbar">Spruch in die Zwischenablage kopiert</string>
+    <string name="back_cd">Zurück</string>
+    <string name="prev_quote_cd">Vorheriger Spruch</string>
+    <string name="next_quote_cd">Nächster Spruch</string>
+    <string name="shuffle_cd">Zufälligen Spruch ziehen</string>
+    <string name="trigger_atomic_effect">I Am Atomic</string>
+    <string name="occasion_label">Perfekt für:</string>
+    <string name="persona_all">Alle</string>
+    <string name="no_results_title">Nichts im Schatten gefunden</string>
+    <string name="no_results_body">Versuche einen anderen Suchbegriff oder setze die Filter zurück.</string>
+    <string name="reset_filters">Filter zurücksetzen</string>
+    <string name="share_chooser_title">Spruch teilen</string>
+</resources>
